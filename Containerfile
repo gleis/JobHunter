@@ -1,4 +1,4 @@
-FROM docker.io/library/node:24.22.2-alpine
+FROM docker.io/library/node:26.15.1-alpine
 
 WORKDIR /app
 ENV NODE_ENV=production
